@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "local.speed-of-sound",
+  "name": "Speed of Sound",
+  "version": "1.0.0",
+  "author": "Mark",
+  "license": "MIT",
+  "description": "Interactive dual-channel oscilloscope and acoustic wave lab for measuring the speed of sound (v = fλ) with slow-motion Trigger X-Ray.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Speed of Sound",
+    "description": "Dual-channel oscilloscope & acoustic wave lab",
+    "category": "Utilities",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "aliases": [
+      "speed of sound",
+      "oscilloscope",
+      "waves",
+      "physics",
+      "sound"
+    ]
+  }
+}
